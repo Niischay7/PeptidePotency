@@ -1,4 +1,6 @@
-# Peptide Activity Regression: Physicochemical Features + Protein Language Models
+# PeptidePotency
+
+### Peptide Activity Regression: Physicochemical Features + Protein Language Models
 
 This project predicts a **continuous activity value for short peptides (6–39 residues)** from sequence alone. It combines hand-engineered **physicochemical descriptors** with embeddings from **ESM-2 protein language models**, trains several regressors with cross-validation, and **stacks** them into a final model.
 
